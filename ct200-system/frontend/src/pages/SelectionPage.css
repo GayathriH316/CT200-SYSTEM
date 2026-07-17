@@ -1,0 +1,54 @@
+/* SelectionPage */
+.tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--r-lg);
+  padding: 4px;
+  width: fit-content;
+}
+
+.tab-btn {
+  padding: 8px 18px;
+  border-radius: var(--r-md);
+  border: none;
+  background: transparent;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--clr-text2);
+  cursor: pointer;
+  font-family: inherit;
+  transition: all .18s;
+}
+
+.tab-btn:hover { background: var(--clr-surface2); color: var(--clr-text); }
+
+.tab-btn--active {
+  background: var(--clr-grad);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(79,110,247,.3);
+}
+
+/* Result */
+.sel-result {
+  background: var(--clr-surface2);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--r-lg);
+  padding: 18px;
+}
+
+.sel-result-header { display: flex; gap: 8px; margin-bottom: 10px; }
+
+.sel-result-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--clr-text);
+  margin-bottom: 10px;
+}
+
+.sel-result-nodes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}

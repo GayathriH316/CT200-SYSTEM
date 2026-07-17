@@ -1,0 +1,53 @@
+/* BrowserPage styles */
+.tree-heading {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--clr-text);
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tree-expand {
+  width: 16px;
+  text-align: center;
+  color: var(--clr-text3);
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+/* Selection panel */
+.selection-panel {
+  border: 1.5px solid var(--clr-primary) !important;
+  background: rgba(79,110,247,.03) !important;
+}
+
+.selected-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.selected-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(79,110,247,.1);
+  color: var(--clr-primary);
+  border-radius: var(--r-full);
+  padding: 4px 10px 4px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.selected-chip button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--clr-primary);
+  font-size: 0.75rem;
+  padding: 0 2px;
+  opacity: .7;
+}
+.selected-chip button:hover { opacity: 1; }

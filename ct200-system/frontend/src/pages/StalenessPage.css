@@ -1,0 +1,55 @@
+/* StalenessPage */
+.stale-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 24px;
+  border-radius: var(--r-xl);
+  border: 1.5px solid;
+  margin-bottom: 0;
+}
+
+.stale-banner--stale {
+  background: var(--clr-warning-bg);
+  border-color: var(--clr-warning);
+}
+
+.stale-banner--fresh {
+  background: var(--clr-success-bg);
+  border-color: var(--clr-success);
+}
+
+.stale-banner-icon { font-size: 1.8rem; flex-shrink: 0; }
+
+.stale-banner-title {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--clr-text);
+  margin-bottom: 4px;
+}
+
+.stale-banner-sub {
+  font-size: 0.8rem;
+  color: var(--clr-text3);
+}
+
+/* Test case rows */
+.stale-tc-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--clr-border);
+}
+
+.stale-tc-row:last-child { border-bottom: none; }
+
+.stale-tc-name {
+  flex: 1;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--clr-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

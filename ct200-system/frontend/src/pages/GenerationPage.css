@@ -1,0 +1,136 @@
+/* GenerationPage */
+.gen-loading-state {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: rgba(79,110,247,.04);
+  border: 1.5px solid rgba(79,110,247,.2) !important;
+  margin-bottom: 20px;
+}
+
+.gen-pulse-ring {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  border-top-color: var(--clr-primary);
+  border-right-color: var(--clr-secondary);
+  animation: spin .8s linear infinite;
+  flex-shrink: 0;
+}
+
+.gen-loading-title {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--clr-primary);
+  margin-bottom: 4px;
+}
+
+.gen-loading-sub {
+  font-size: 0.82rem;
+  color: var(--clr-text3);
+}
+
+/* Status bar */
+.gen-status-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Test case list */
+.tc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tc-card {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.tc-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  cursor: pointer;
+  transition: background .15s;
+}
+
+.tc-card-header:hover { background: var(--clr-surface2); }
+
+.tc-index {
+  width: 28px; height: 28px;
+  background: var(--clr-grad);
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.tc-title-wrap { flex: 1; overflow: hidden; }
+
+.tc-title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--clr-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tc-meta { display: flex; gap: 6px; margin-top: 4px; flex-wrap: wrap; }
+
+.tc-toggle { color: var(--clr-text3); font-size: 0.85rem; }
+
+.tc-body {
+  padding: 0 18px 18px;
+  border-top: 1px solid var(--clr-border);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-top: 14px;
+}
+
+.tc-section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--clr-text3);
+  margin-bottom: 6px;
+}
+
+.tc-section-text {
+  font-size: 0.875rem;
+  color: var(--clr-text2);
+  line-height: 1.65;
+}
+
+.tc-expected {
+  background: var(--clr-success-bg);
+  color: var(--clr-success);
+  border-radius: var(--r-sm);
+  padding: 8px 12px;
+  font-weight: 500;
+}
+
+.tc-steps {
+  padding-left: 20px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.tc-steps li {
+  font-size: 0.875rem;
+  color: var(--clr-text2);
+  line-height: 1.6;
+}
