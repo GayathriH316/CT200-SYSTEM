@@ -375,9 +375,7 @@ This should not happen. If it does, check:
 5. **Batch Processing**: Queue system for large document ingestions
 6. **Metrics**: Track generation success rates and LLM performance
 
-## License
 
-[Add your license here]
 
 ## Support
 
